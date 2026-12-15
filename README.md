@@ -34,7 +34,7 @@ B.S. in Data Analytics
 Expected Graduation: Spring 2027
 
 ## Career Interests
-- Baseball Analytics
+- Sports Analytics
 - Sports Data Science
 - Player Evaluation
 - Performance Analysis
